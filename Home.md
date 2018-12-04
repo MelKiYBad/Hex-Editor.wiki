@@ -77,7 +77,7 @@
 `void AddColumn(const char *Text,int Width,int iSubItem);`<br>
 	
 *  создаёт строку в таблице<br>
-int CreateRow(int ItemID);`<br>
+`int CreateRow(int ItemID);`<br>
 	
 *  добавляет подкатегория указанную строку в указанную категорию<br>
 `void AddRow(const char *Text,int RowID,int ItemID);`<br>
