@@ -64,3 +64,41 @@
 	
 *  возвращает окно текстовой панели<br>
 `HWND GetRichWindow(void);`<br>
+
+<h1>CListView</h1><br>
+
+*  создаёт таблицу<br>
+`CListView(HINSTANCE hInstance,HWND ParentWindow,int X,int Y,int Width,int Height);`<br>
+	
+*  вызывается при удалении таблицы<br>
+`~CListView(void);`<br>
+	
+*  добавляет в шапку таблицы категорию<br>
+`void AddColumn(const char *Text,int Width,int iSubItem);`<br>
+	
+*  создаёт строку в таблице<br>
+int CreateRow(int ItemID);`<br>
+	
+*  добавляет подкатегория указанную строку в указанную категорию<br>
+`void AddRow(const char *Text,int RowID,int ItemID);`<br>
+	
+*  возвращает текст ячейки указанной строки и категории<br>
+`char *GetRowText(int RowID,int ItemID);`<br>
+	
+*  присваивает SelectedRowID RowID<br>
+`void OnCLickCallback(int RowID);`<br>
+	
+*  возвращает SelectedRowID<br>
+`int GetSelectedRowID(void);`<br>
+	
+*  возвращает позицию таблицы по кординате X<br>
+`int GetPositionX(void);`<br>
+	
+*  возвращает позицию таблицы по кординате Y<br>
+`int GetPositionY(void);`<br>
+	
+*  задаёт размер ширины и высоты таблицы<br>
+`void SetListViewSize(int Width,int Height);`<br>
+	
+*  возвращает окно таблицы<br>
+`HWND GetListViewWindow(void);`<br>
