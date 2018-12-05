@@ -102,3 +102,26 @@
 	
 *  возвращает окно таблицы<br>
 `HWND GetListViewWindow(void);`<br>
+
+<h1>CFileStream</h1><br>
+
+*  читает файл<br>
+`CFileStream(const char *FilePath);`<br>
+	
+*  вызывается при удалении<br>
+`~CFileStream(void);`<br>
+	
+*  сохраняет файл<br>
+`bool SaveFile(const char *FilePath);`<br>
+	
+*  задаёт байт данных в массив данных Mem по указанному индексу<br>
+`void SetCharByIndex(unsigned char Byte,int Index);`<br>
+	
+*  возвращяет байт данныс с массива данных Mem по указанному индексу<br>
+`unsigned char GetFileByIndex(int Byte);`<br>
+	
+*  возвращяет массив данных загруженного файла Mem<br>
+`unsigned char *GetFile(void);`<br>
+	
+*  возвращает размер загруженного файла<br>
+`int GetFileSize(void);`<br>
