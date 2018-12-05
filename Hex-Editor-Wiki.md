@@ -195,3 +195,40 @@
 	
 *  возвращает окно кнопки<br>
 `HWND GetButtonWindow(void);`<br>
+
+<h1>CBitmap</h1><br>
+
+*  загружает и создаёт картинку BMP из ресурса<br>
+`CBitmap(HINSTANCE hInstance,unsigned long Resource);`<br>
+	
+*  вызывается при удалении картинки BMP<br>
+`~CBitmap(void);`<br>
+	
+*  рисует картинку BMP на указанное окно<br>
+`void DrawBitmap(HWND ParentWindow,int X,int Y,int Width,int Height);`<br>
+
+<h1>CApplication</h1><br>
+
+*  создаёт приложение<br>
+`CApplication(HINSTANCE hInstance);`<br>
+	
+*  вызывается при удалении приложения<br>
+`~CApplication(void);`<br>
+	
+*  запускает приложение<br>
+`void RunApplication(void);`<br>
+	
+*  возвращает ширину главного окна<br>
+`int GetApplicationWidth(void);`<br>
+	
+*  возвращает высоту главного окна<br>
+`int GetApplicationHeight(void);`<br>
+	
+*  возвращает главное окно приложения<br>
+`HWND GetApplicationWindow(void);`<br>
+	
+*  возвращает HINSTANCE приложения<br>
+`HINSTANCE GetApplicationInstance(void);`<br>
+	
+*  обработчик Windows сообщений<br>
+`static LRESULT WINAPI MsgProc(HWND Window,UINT MessageID,WPARAM wParam,LPARAM lParam);`<br>
