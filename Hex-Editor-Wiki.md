@@ -125,3 +125,73 @@
 	
 *  возвращает размер загруженного файла<br>
 `int GetFileSize(void);`<br>
+
+<h1>CEdit</h1><br>
+
+*  создаёт текстовую строку<br>
+`CEdit(HINSTANCE hInstance,HWND ParentWindow,int cHeight,const char *Text,int X,int Y,int Width,int Height,int CharLimit,int cEditID,long Flag);`<br>
+	
+*  вызывается при удалении текстовой строки<br>
+`~CEdit(void);`<br>
+
+*  задаёт текст текстовой строки<br>
+`void SetEditText(const char *Text);`<br>
+	
+*  возвращает текст с текстовой строки<br>
+`char *GetEditText(void);`<br>
+	
+*  задаёт позицию текстовой строки по кординатам X и Y<br>
+`void SetEditPosition(int X,int y);`<br>
+	
+*  возвращает кординату X позиции текстовой строки<br>
+`int GetEditPositionX(void);`<br>
+	
+*  возвращает кординату Y позиции текстовой строки<br>
+`int GetEditPositionY(void);`<br>
+	
+*  задаёт размер размеры ширины и высоты текстовой строки<br>
+`void SetEditSize(int Width,int Height);`<br>
+	
+*  возвращает ширину текстовой строки<br>
+`int GetEditWidth(void);`<br>
+	
+*  возвращает высоту текстовой строки<br>
+`int GetEditHeight(void);`<br>
+	
+*  возвращает кол-во символов в текстовой строке<br>
+`int GetEditTextSize(void);`<br>
+	
+*  возвращает окно текстовой строки<br>
+`HWND GetEditWindow(void);`<br>
+
+<h1>CButton</h1><br>
+
+*  создает кнопку<br>
+`CButton(HINSTANCE hInstance,HWND ParentWindow,int X,int Y,int Width,int Height,const char *Title,unsigned long ButtonID);`<br>
+	
+*  вызывается при удалении кнопки<br>
+`~CButton(void);`<br>
+	
+*  возвращяет ID кнопки
+`int GetButtonID(void);`
+	
+*  задаёт кнопки позицию по кординатам X и Y<br>
+`void SetButtonPosition(int X,int Y);`<br>
+	
+*  возвращает позицию кнопки по кординате X<br>
+`int GetButtonPositionX(void);`<br>
+	
+*  возвращает позицию кнопки по кординате Y<br>
+`int GetButtonPositionY(void);`<br>
+	
+*  задаёт размер размеры ширины и высоты кнопки<br>
+`void SetButtonSize(int Width,int Height);`<br>
+	
+*  возвращает ширину кнопки<br>
+`int GetButtonWidth(void);`<br>
+	
+*  возвращает высоту кнопки<br>
+`int GetButtonHeight(void);`<br>
+	
+*  возвращает окно кнопки<br>
+`HWND GetButtonWindow(void);`<br>
